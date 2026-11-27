@@ -20,7 +20,7 @@ header {
         to bottom,
         #000000 0%,
         #000000 90%,
-        rgba(49, 49, 42, 0.7) 100%
+        rgba(0, 0, 0, 0.856); 100%
     );
 }
 
@@ -99,7 +99,7 @@ p7 {
 }
 
 .pgb {
-        background-color: rgba(49, 49, 42, 0.7);
+        background-color: rgba(0, 0, 0, 0.856);
         padding: 20px;
 }
 
