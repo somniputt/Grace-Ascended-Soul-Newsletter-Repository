@@ -222,6 +222,7 @@ p7 {
         height: 50px;
         top: 15px;
         right: 15px;
+        border-color: black;
     }
 
     .icon {
