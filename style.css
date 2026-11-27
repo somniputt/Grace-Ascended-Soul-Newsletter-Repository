@@ -1,0 +1,154 @@
+body {
+    background-image: url(images-nov/goobers_background.gif);
+    background-size: 100% auto;
+    background-position: center;
+    background-attachment: scroll;
+    background-repeat: repeat-y;
+    background-color: black;
+
+    color: white;
+    font-weight: 900;
+    margin: 0;
+    text-align: center;
+}
+
+
+header {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(
+        to bottom,
+        #000000 0%,
+        #000000 90%,
+        rgba(49, 49, 42, 0.7) 100%
+    );
+}
+
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 42px;
+    padding: 20px;
+}
+
+h2 {
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-size: 25px;
+}
+
+h3 {
+    color: #ff7d41;
+    font-size: 30px;
+}
+
+h4 {
+    font-size: 40px;
+    padding: 40px;
+}
+
+h7 {
+    font-size: 40px;
+}
+
+h9 {
+    font-size: 50px;
+}
+
+p7 {
+    color: black;
+}
+
+.headers {
+    font-family: 'Rubik Mono One', sans-serif;
+    
+}    
+
+.paragraphs {
+    font-family: 'SimSun', sans-serif;
+
+    font-size: 30px;
+    
+
+}
+
+.small-photo {
+    width: 750px;
+}
+
+.smaller-photo {
+    width: 500px;
+}
+
+#SCode {
+    font-size: 20px;
+}
+
+#submitCode {
+    font-size: 20px;
+}
+
+#codeMessage {
+    font-size: 30px;
+}
+
+#TLink {
+    font-size: 30px;
+}
+
+.pgb {
+        background-color: rgba(49, 49, 42, 0.7);
+        padding: 20px;
+}
+
+
+.lbg {
+   background-color: rgba(0, 0, 0, 0.90);
+    padding: 20px;
+    width: fit-content;
+    text-align: center;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+
+#musictoggle {
+    cursor: pointer;
+    width: 65px;
+    height: 65px;
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    border-radius: 15px;
+    background-color: black;
+    }
+
+#submitCode {
+    cursor: pointer;
+    background-color: black;
+    border: 5px solid gold;
+    border-radius: 15px; 
+    color: white;  
+}
+
+#SCode {
+    background-color: black;
+    border: 5px solid gold;
+    border-radius: 15px;
+    color: white;
+}
+
+.icon   {
+    width: 55px;
+    height: 55px;
+    border-radius: 15px;
+    border: 5px solid gold;
+    top: 30px;
+    right: 30px;
+    position: fixed;
+}
+
+.supersecretcode {
+    cursor: crosshair;
+}
