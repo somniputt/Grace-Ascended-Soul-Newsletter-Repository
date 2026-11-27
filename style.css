@@ -152,3 +152,83 @@ p7 {
 .supersecretcode {
     cursor: crosshair;
 }
+
+
+@media screen and (max-width: 600px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    html, body {
+        width: 100%;
+        min-width: 0;
+    }
+
+    header {
+        width: 100%;
+        padding: 20px 15px;
+    }
+
+    .pgb {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .paragraphs {
+        display: block;
+        font-size: 18px;
+        width: 100%;
+    }
+
+    .small-photo,
+    .smaller-photo,
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 30px;
+        padding: 10px;
+    }
+
+    h2 {
+        font-size: 20px;
+        padding: 15px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+
+    h4 {
+        font-size: 28px;
+        padding: 20px;
+    }
+
+    h7 {
+        display: block;
+        font-size: 28px;
+    }
+
+    h9 {
+        display: block;
+        font-size: 36px;
+    }
+
+    #musictoggle {
+        width: 50px;
+        height: 50px;
+        top: 15px;
+        right: 15px;
+    }
+
+    .icon {
+        width: 45px;
+        height: 45px;
+        top: 15px;
+        right: 15px;
+    }
+
+}
