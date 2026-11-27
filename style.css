@@ -232,3 +232,34 @@ p7 {
     }
 
 }
+@media screen and (max-width: 600px) {
+
+    html {
+        width: 100%;
+        margin: 0;
+    }
+
+    body {
+        width: 100vw;
+        min-width: 100vw;
+        margin: 0;
+        padding: 0;
+
+        background-size: 100vw auto;
+        background-position: top center;
+    }
+
+    header,
+    .pgb {
+        width: 100vw;
+        max-width: none;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .pgb {
+        display: block;
+        box-sizing: border-box;
+    }
+
+}
