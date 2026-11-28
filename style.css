@@ -73,10 +73,10 @@ p7 {
 }    
 
 .paragraphs {
-    @font-face {
-        font-family: 'placeholder';
-        src: url('placeholder.ttf');
-    font-size: 30px;
+    custom-text {
+        font-family: 'god' , sans-serif; 
+    }
+        font-size: 30px;
     
 
 }
