@@ -67,8 +67,9 @@ p7 {
 }    
 
 .paragraphs {
-    font-family: 'SimSun', sans-serif;
-
+    @font-face {
+        font-family: 'placeholder';
+        src: url('placeholder.ttf');
     font-size: 30px;
     
 
