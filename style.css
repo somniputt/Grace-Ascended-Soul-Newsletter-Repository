@@ -1,9 +1,11 @@
-body {
-
-    @font-face {
+@font-face {
         font-family: 'god';
         src: url('god.ttf');
     }
+
+body {
+
+    
     
     background-image: url(images-nov/goobers_background.gif);
     background-size: 100% auto;
